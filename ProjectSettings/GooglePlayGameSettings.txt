@@ -1,0 +1,8 @@
+lastUpgrade=20100
+proj.pluginVersion=2.1.0
+proj.AppId=1066044271056
+and.BundleId=com.codewave.skydodge
+proj.classDir=Assets%2fScripts
+proj.ConstantsClassName=GPGSIds
+and.ResourceData=%3c%3fxml+version%3d%221.0%22+encoding%3d%22utf-8%22%3f%3e%0a%3c%21--Google+Play+Games+Services+IDs+for+Sky+Dodge+(from+Play+Console+%3e+Play+Games+Services+%3e+Leaderboards+%3e+Get+resources).%0a++++Paste+this+whole+text+into+Unity%3a+Window+%3e+Google+Play+Games+%3e+Setup+%3e+Android+setup+%3e+%22Resources+Definition%22%2c+then+click+Setup.--%3e%0a%3cresources%3e%0a++%3c%21--app_id--%3e%0a++%3cstring+name%3d%22app_id%22+translatable%3d%22false%22%3e1066044271056%3c%2fstring%3e%0a++%3c%21--package_name--%3e%0a++%3cstring+name%3d%22package_name%22+translatable%3d%22false%22%3ecom.codewave.skydodge%3c%2fstring%3e%0a++%3c%21--leaderboard+Top+Scores--%3e%0a++%3cstring+name%3d%22leaderboard_top_scores%22+translatable%3d%22false%22%3eCgkI0NPCqYMfEAIQAQ%3c%2fstring%3e%0a%3c%2fresources%3e%0a
+android.SetupDone=true

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--Google Play Games Services IDs for Sky Dodge (from Play Console > Play Games Services > Leaderboards > Get resources).
+    Paste this whole text into Unity: Window > Google Play Games > Setup > Android setup > "Resources Definition", then click Setup.-->
+<resources>
+  <!--app_id-->
+  <string name="app_id" translatable="false">1066044271056</string>
+  <!--package_name-->
+  <string name="package_name" translatable="false">com.codewave.skydodge</string>
+  <!--leaderboard Top Scores-->
+  <string name="leaderboard_top_scores" translatable="false">CgkI0NPCqYMfEAIQAQ</string>
+</resources>

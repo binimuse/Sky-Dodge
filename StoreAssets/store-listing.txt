@@ -1,0 +1,46 @@
+SKY DODGE - Google Play store listing
+=====================================
+
+APP NAME (max 30)
+Sky Dodge
+
+SHORT DESCRIPTION (max 80)
+Drag to dodge falling blocks, grab gold coins and beat the top scores!
+
+FULL DESCRIPTION (max 4000)
+How long can you survive the falling sky?
+
+Sky Dodge is a simple, fast arcade game. Drag your block left and right to dodge everything falling from above, grab gold coins, and push your best score higher every run. Easy to learn, hard to put down.
+
+FEATURES
+• One-finger controls: just drag to dodge
+• Power-ups: Shield saves you from one hit, Slow Motion calms the chaos, Magnet pulls coins to you
+• Missions: finish goals to earn bonus coins; each new mission gets harder
+• Daily gift: come back every day for free coins
+• Skins: unlock colourful skins with your coins
+• Shrink upgrade: make your block smaller and squeeze through tight gaps
+• TOP SCORES: compete with players around the world on the Google Play Games leaderboard
+• Ethiopian music soundtrack
+• Play in English or Amharic (አማርኛ)
+• Small download, works offline (internet needed only for online scores and ads)
+
+Watch an optional ad to continue a run or double your coins.
+
+Made by binimuse.
+
+CATEGORY
+Game > Arcade
+
+TAGS (pick up to 5 in Play Console)
+Arcade, Casual, Offline, Single player, Stylized
+
+CONTACT EMAIL
+(your developer email - required)
+
+PRIVACY POLICY URL
+(required because the game shows ads - see notes below)
+
+GRAPHICS (in this folder)
+App icon (512 x 512):          play-store-icon-512.png
+Feature graphic (1024 x 500):  feature-graphic-1024x500.png
+Phone screenshots:             take 4-8 on your phone (menu, gameplay, power-up, missions, game over)
