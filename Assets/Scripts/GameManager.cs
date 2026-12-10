@@ -112,7 +112,7 @@ public class GameManager : MonoBehaviour
     int stylesForWidth, stylesForHeight;
     Loc.Lang stylesForLang;
     GUIStyle langButtonStyle;
-    GUIStyle playButtonStyle, bestStyle, captionStyle, doneStyle, lockedStyle;
+    GUIStyle playButtonStyle, bestStyle, captionStyle, doneStyle, lockedStyle, yearStyle;
     static readonly GUIContent measure = new GUIContent();
 
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
@@ -924,6 +924,8 @@ public class GameManager : MonoBehaviour
         playButtonStyle = MakeButtonStyle(new Color(1f, 0.8f, 0.2f, 1f), new Color(0.8f, 0.6f, 0.1f, 1f), new Color(0.15f, 0.1f, 0f), Mathf.RoundToInt(baseSize * 1.05f));
         bestStyle = new GUIStyle(textStyle) { fontSize = Mathf.RoundToInt(baseSize * 0.85f), fontStyle = FontStyle.Bold };
         bestStyle.normal.textColor = Coin.Gold;
+        // Year on the age question: bold, normal text size (the big title size was too large)
+        yearStyle = new GUIStyle(textStyle) { fontStyle = FontStyle.Bold };
         captionStyle = new GUIStyle(tinyStyle);
         captionStyle.normal.textColor = new Color(0.7f, 0.75f, 0.9f);
         doneStyle = new GUIStyle(smallStyle) { fontStyle = FontStyle.Bold };
@@ -935,7 +937,7 @@ public class GameManager : MonoBehaviour
         // Amharic needs a font with Ethiopic letters (null = Unity's default font)
         Font font = Loc.CurrentFont;
         foreach (var s in new[] { titleStyle, textStyle, smallStyle, tinyStyle, popupStyle, coinStyle, buttonStyle, goldButtonStyle, smallButtonStyle,
-                                  playButtonStyle, bestStyle, captionStyle, doneStyle, lockedStyle })
+                                  playButtonStyle, bestStyle, captionStyle, doneStyle, lockedStyle, yearStyle })
             s.font = font;
 
         // The language button always shows the other language, so it always needs the Ethiopic font
@@ -1017,7 +1019,9 @@ public class GameManager : MonoBehaviour
         if (Button(new Rect(px + pw - edge - sb * 2 - gap, rowY, sb, rowH), ">")) ageYear += 1;
         if (Button(new Rect(px + pw - edge - sb, rowY, sb, rowH), ">>")) ageYear += 10;
         ageYear = Mathf.Clamp(ageYear, 1920, thisYear);
-        Label(new Rect(px, rowY, pw, rowH), ageYear.ToString(), titleStyle);
+        // The year sits in the gap between [<] and [>], never over the buttons
+        float side = edge + sb * 2 + gap * 2;
+        Label(new Rect(px + side, rowY, pw - side * 2, rowH), ageYear.ToString(), yearStyle);
 
         // OK works once a believable year is picked (not this year)
         bool ok = ageYear <= thisYear - 3;
