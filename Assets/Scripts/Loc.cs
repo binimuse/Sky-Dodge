@@ -107,8 +107,8 @@ public static class Loc
         { "new_best", "NEW BEST!" },
         { "score_best", "Score: {0}   Best: {1}" },
         { "run_coins", "Coins this run: {0}" },
-        { "continue_ad", "WATCH AD TO CONTINUE" },
-        { "double_ad", "2X COINS (WATCH AD)" },
+        { "continue_ad", "WATCH AD TO CONTINUE (~30s)" },
+        { "double_ad", "2X COINS (~30s AD)" },
         { "play_again", "PLAY AGAIN" },
         { "menu_skins", "MENU / SKINS" },
 
@@ -193,8 +193,8 @@ public static class Loc
         { "new_best", "አዲስ ሪከርድ!" },
         { "score_best", "ውጤት፦ {0}   ምርጥ፦ {1}" },
         { "run_coins", "በዚህ ዙር የተሰበሰበ ሳንቲም፦ {0}" },
-        { "continue_ad", "ለመቀጠል ማስታወቂያ ይመልከቱ" },
-        { "double_ad", "2X ሳንቲም (ማስታወቂያ ይመልከቱ)" },
+        { "continue_ad", "ለመቀጠል ማስታወቂያ ይመልከቱ (~30 ሰከንድ)" },
+        { "double_ad", "2X ሳንቲም (~30 ሰከንድ ማስታወቂያ)" },
         { "play_again", "እንደገና ተጫወት" },
         { "menu_skins", "ዋና ገጽ / መልኮች" },
 

@@ -24,7 +24,7 @@ public class GameManager : MonoBehaviour
     const float StartSpawnInterval = 0.9f;
     const float MinSpawnInterval = 0.3f;
     const float CoinSpawnInterval = 2.2f;
-    const int InterstitialEveryNGameOvers = 3;
+    const int InterstitialEveryNGameOvers = 5; // first one after the 5th game over, so new players get a few ad-free games
     const int StarCount = 50;
 
     // --- Skins: unlock with coins. Add your own! ---
